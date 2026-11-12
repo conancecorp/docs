@@ -74,5 +74,5 @@ Conance ne peut pas deviner une assiette absente des relevés. Un encours affich
 | Encours retenu | Base de calcul retenue par le partenaire pour sa commission récurrente |
 | Production | Montants commissionnés en droits d'entrée |
 | Nature récurrente | Nature dont l'absence sur un contrat crée une attente (par défaut : Encours). Se règle dans [Natures d'opération](/settings/operation-natures) |
-| Rythme observé | Intervalle habituel entre deux commissions récurrentes d'un contrat, déduit de son historique. Il n'est jamais saisi |
-| Période | Libellé du **bordereau** (facturation du partenaire). Sans rapport avec le rythme du contrat |
+| Périodicité observée | Intervalle habituel entre deux commissions récurrentes d'un contrat, déduit de son historique. Elle n'est jamais saisie |
+| Période | Libellé du **bordereau** (facturation du partenaire). Sans rapport avec la périodicité du contrat |

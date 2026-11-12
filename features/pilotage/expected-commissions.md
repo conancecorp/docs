@@ -11,17 +11,17 @@ Le badge en tête de bloc donne le nombre de contrats concernés ; le montant à
 
 ## Contrats observés (« dormants »)
 
-Un contrat est signalé quand une commission de **nature récurrente** (Encours par défaut) ne revient plus au rythme qu'il avait montré jusque-là.
+Un contrat est signalé quand une commission de **nature récurrente** (Encours par défaut) ne revient plus selon la périodicité observée jusque-là.
 
-- Le **rythme** est observé sur l'historique du contrat : intervalle médian entre deux commissions récurrentes. Il n'est jamais demandé ; s'il est faux, [corrigez-le depuis le prévisionnel](/features/pilotage/forecast#corriger-le-rythme) — la correction vaut aussi ici.
-- Le **retard** est mesuré depuis la dernière commission reçue, par rapport à ce rythme.
-- Le **manque** est estimé au dernier montant réellement encaissé — jamais reconstitué depuis assiette × taux.
+- La **périodicité** est observée sur l'historique du contrat : intervalle médian entre deux commissions récurrentes. Elle n'est jamais demandée ; si elle est fausse, [corrigez-la depuis le prévisionnel](/features/pilotage/forecast#corriger-la-periodicite) — la correction vaut aussi ici.
+- Le **retard** est mesuré depuis la dernière commission reçue, par rapport à cette périodicité.
+- Le **montant non perçu** est estimé au dernier montant réellement encaissé — jamais reconstitué depuis assiette × taux.
 
-Les colonnes : contrat et client, partenaire, origine, « depuis / attendue », manque estimé.
+Les colonnes : contrat et client, partenaire, origine, « depuis / attendue », non perçu (estimé).
 
-### Contrats sans rythme
+### Contrats sans périodicité
 
-Un contrat vu une seule fois, muet depuis plus de 12 mois, n'a pas de rythme : rien à chiffrer. Ces contrats sont **comptés dans le badge** mais **repliés** sous la liste, en une ligne dépliable, pour ne pas noyer les contrats sur lesquels agir. Dépliez-les pour les juger un par un.
+Un contrat vu une seule fois, sans versement depuis plus de 12 mois, n'a pas de périodicité : rien à chiffrer. Ces contrats sont **comptés dans le badge** mais **repliés** sous la liste, en une ligne dépliable, pour ne pas noyer les contrats sur lesquels agir. Dépliez-les pour les juger un par un.
 
 ### Actions sur un contrat observé
 
@@ -110,4 +110,4 @@ Le montant d'un contrat observé est une **estimation** (le dernier versement ×
 
 ## Ce que l'état vide signifie
 
-« Rien ne manque : tous les contrats suivent leur rythme, et les attentes sont soldées » — c'est le résultat recherché.
+« Aucun écart : tous les contrats respectent leur périodicité, et les attentes sont soldées » — c'est le résultat recherché.

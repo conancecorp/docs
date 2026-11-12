@@ -40,8 +40,8 @@ L'interrupteur **Récurrente** dit si une nature est attendue à intervalle rég
 
 Par défaut, seule **Encours** est récurrente. Un cabinet qui facture des **honoraires de suivi annuels** peut rendre *Honoraires* récurrente ; le réglage est propre au cabinet.
 
-::: info Le rythme n'est pas ici
-Le réglage dit *quelles* natures reviennent, pas *à quelle fréquence* : le rythme de chaque contrat est **observé** sur son historique, jamais saisi.
+::: info La périodicité n'est pas ici
+Le réglage dit *quelles* natures reviennent, pas *à quelle fréquence* : la périodicité de chaque contrat est **observée** sur son historique, jamais saisie.
 :::
 
 ## Permissions
