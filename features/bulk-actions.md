@@ -6,7 +6,7 @@ Les actions en masse s'appliquent à une sélection de lignes — ou à **tout c
 
 | Page | Modifier en masse | Supprimer en masse | Autre |
 |------|-------------------|--------------------|-------|
-| Commissions | Type d'opération, code ISIN, n° facture, code apporteur, période, conseiller | Oui | — |
+| Commissions | Type d'opération, code ISIN, n° facture, code apporteur, période, conseiller, entité | Oui | — |
 | Contrats | Conseiller, partenaire, produit, détail partenaire, client, entité | Oui | Fusionner |
 | Produits | Type, activité, partenaire | Oui | — |
 | Clients | — | Oui | — |
@@ -49,6 +49,8 @@ Le type d'opération a été mal choisi : filtrez par *Fichier d'import* et par 
 ### Réaffecter un portefeuille
 
 Un conseiller quitte le cabinet : sur **Contrats**, filtrez par ce conseiller, sélectionnez tout, **Modifier** → nouveau conseiller, *À partir du* la date de son départ. Ses commissions passées lui restent, les suivantes vont au nouveau → [Historique du conseiller](/features/contracts/advisor-history). Passez ensuite l'ancien conseiller en inactif.
+
+Même chemin pour déplacer des contrats d'une agence à une autre : **Modifier** → nouvelle entité, *À partir du* la date du transfert → [Historique de l'entité](/features/contracts/entity-history).
 
 ### Qualifier les produits d'un partenaire
 

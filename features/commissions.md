@@ -13,7 +13,7 @@ La page **Commissions** liste toutes les lignes de commission du cabinet, import
 | Conseiller | Conseiller qui a touché la commission : celui qui suivait le contrat à sa période, ou celui à qui elle a été attribuée à la main (icône) → [Historique du conseiller](/features/contracts/advisor-history) |
 | Partenaire | Compagnie ou société de gestion |
 | Détail part. | [Détail partenaire](/settings/partner-details) |
-| Entité | [Entité](/settings/entities) du contrat |
+| Entité | [Entité](/settings/entities) de la commission : celle du contrat à sa période, ou celle à laquelle elle a été rattachée à la main (icône) → [Historique de l'entité](/features/contracts/entity-history) |
 | Type d'opération | Libellé du partenaire |
 | Nature | Nature Conance (Encours, Droit d'entrée…) |
 | Produit, Type produit, Activité | Depuis le produit du contrat |
@@ -58,7 +58,7 @@ Les listes de valeurs s'ajustent aux autres filtres actifs. Les filtres sont mé
 | Action | Détail |
 |--------|--------|
 | **Voir** | Toutes les informations : contrat, client, conseiller, source d'import, dates |
-| **Modifier** | Montant, date, contrat, conseiller (vide = celui du contrat, voir [Historique du conseiller](/features/contracts/advisor-history#attribuer-des-commissions-a-un-autre-conseiller)), type d'opération (qui détermine la nature), taux, base de calcul, ISIN, code apporteur, n° de facture, période |
+| **Modifier** | Montant, date, contrat, conseiller (vide = celui du contrat, voir [Historique du conseiller](/features/contracts/advisor-history#attribuer-des-commissions-a-un-autre-conseiller)), entité (vide = celle du contrat, voir [Historique de l'entité](/features/contracts/entity-history#rattacher-des-commissions-a-une-autre-entite)), type d'opération (qui détermine la nature), taux, base de calcul, ISIN, code apporteur, n° de facture, période |
 | **Supprimer** | Confirmation requise. La ligne compte encore dans le quota pendant 30 jours ([rétention](/company/subscription#quotas-et-retention)) |
 
 ## Créer une commission manuellement

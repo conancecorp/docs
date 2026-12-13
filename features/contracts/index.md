@@ -58,7 +58,7 @@ Le passage en *Résilié* se fait depuis la fiche du contrat, ou en un clic (**M
 
 ## Fiche du contrat
 
-Le bouton **Voir** ouvre la fiche : informations générales, alias, partenaire et produit (type, activité), client et conseiller, avec l'[historique du conseiller](/features/contracts/advisor-history) en frise ou en tableau. Depuis la fiche :
+Le bouton **Voir** ouvre la fiche : informations générales, alias, partenaire et produit (type, activité), client et conseiller, avec l'[historique du conseiller](/features/contracts/advisor-history) et l'[historique de l'entité](/features/contracts/entity-history) en frise ou en tableau. Depuis la fiche :
 
 - **Modifier** le contrat
 - **Attendre une commission** : déclarer une [commission attendue](/features/pilotage/expected-commissions#declarer-depuis-la-fiche-du-contrat) sur ce contrat
@@ -67,11 +67,11 @@ Le bouton **Voir** ouvre la fiche : informations générales, alias, partenaire 
 
 Sélectionnez des contrats, puis :
 
-- **Modifier** : conseiller (*À partir du* une date, ou *Corriger tout l'historique*), partenaire, produit, détail partenaire, client, entité — chaque champ laissé sur *Ne pas modifier* est conservé
+- **Modifier** : conseiller et entité (*À partir du* une date, ou *Corriger tout l'historique*), partenaire, produit, détail partenaire, client — chaque champ laissé sur *Ne pas modifier* est conservé
 - **Supprimer**
 - **Fusionner** (bouton dédié en tête de page)
 
-→ [Actions en masse](/features/bulk-actions) · [Fusion de contrats](/features/contracts/merge) · [Historique du conseiller](/features/contracts/advisor-history)
+→ [Actions en masse](/features/bulk-actions) · [Fusion de contrats](/features/contracts/merge) · [Historique du conseiller](/features/contracts/advisor-history) · [Historique de l'entité](/features/contracts/entity-history)
 
 ## Supprimer un contrat
 

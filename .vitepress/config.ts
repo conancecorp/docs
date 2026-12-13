@@ -88,6 +88,7 @@ export default defineConfig({
             { text: 'Contrats', link: '/features/contracts/' },
             { text: 'Fusion de contrats', link: '/features/contracts/merge' },
             { text: 'Historique du conseiller', link: '/features/contracts/advisor-history' },
+            { text: "Historique de l'entité", link: '/features/contracts/entity-history' },
             { text: 'Clients', link: '/features/clients' },
             { text: 'Conseillers', link: '/features/advisors' },
             { text: 'Partenaires', link: '/features/partners' },
