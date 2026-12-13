@@ -18,9 +18,11 @@ Le graphique empile, pour chaque mois, l'**encaissé** (ce qui est tombé, toute
 
 ## Méthode de projection
 
-Pour chaque contrat, Conance part du **dernier versement** d'une nature récurrente et de **l'écart médian observé** entre ses versements, puis répète cette échéance jusqu'à décembre, **au dernier montant encaissé, repris tel quel** — sans moyenne, sans tendance, sans multiplicateur.
+Pour chaque contrat, Conance part du **dernier versement** d'une nature récurrente et de **l'écart médian observé** entre ses versements, puis répète cette échéance jusqu'à décembre, **au montant du dernier versement, repris tel quel** — sans moyenne, sans tendance, sans multiplicateur. Une régularisation négative ou nulle n'est pas un versement : c'est le dernier montant positif qui est repris.
 
-La périodicité n'est **jamais demandée** : elle est déduite des bordereaux importés. Un contrat qui figure dans chaque bordereau mensuel de son partenaire est vu comme **mensuel** ; un contrat présent une fois par trimestre, comme **trimestriel**. Si l'observation se trompe, vous pouvez [corriger la périodicité](#corriger-la-periodicite) d'un contrat.
+La périodicité n'est **jamais demandée** : elle est déduite des bordereaux importés, à raison d'un versement par **période** de bordereau. Un contrat qui figure dans chaque bordereau mensuel de son partenaire est vu comme **mensuel** ; un contrat présent une fois par trimestre, comme **trimestriel** — même si son relevé détaille les trois mois avec une ligne datée par mois. Si l'observation se trompe, vous pouvez [corriger la périodicité](#corriger-la-periodicite) d'un contrat.
+
+Un bordereau arrive après sa période. Conance apprend, pour chaque partenaire, le **délai habituel** entre la période d'un bordereau et son import dans le cabinet (un mois tant qu'il n'a pas pu le mesurer). Un contrat n'est **en retard** qu'une fois ce délai passé : le bordereau qui devait porter son versement aurait dû arriver, et il est arrivé sans lui.
 
 La périodicité est **la même** que celle qui signale les [contrats dormants](/features/pilotage/expected-commissions) : un contrat ne peut pas être « en retard » d'un côté et « attendu le mois prochain » de l'autre. Une périodicité corrigée vaut des deux côtés.
 
@@ -28,7 +30,8 @@ Règles complémentaires :
 
 | Situation | Traitement |
 |-----------|-----------|
-| Attente déclarée sur une nature récurrente | **Remplace** la projection du même contrat le même mois : ce que vous avez annoncé vaut mieux que ce qui est extrapolé |
+| Attente déclarée sur une nature récurrente | **Remplace** l'échéance projetée la plus proche du même contrat (le même mois, ou à moins d'une demi-périodicité) : ce que vous avez annoncé vaut mieux que ce qui est extrapolé |
+| Versement attendu plus tôt dans l'année, dont le bordereau n'est pas encore arrivé (contrat à l'heure) | Reste dans le total, **sur le mois en cours** : le total ne bondit plus à l'arrivée du bordereau |
 | Attente déclarée sur une autre nature | **S'ajoute** à la projection |
 | Commission récurrente déjà perçue ce mois-ci | Le mois n'est pas projeté en plus |
 | Année passée | Rien n'est projeté ; le total est exact, sans tilde |

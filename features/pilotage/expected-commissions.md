@@ -13,9 +13,9 @@ Le badge en tête de bloc donne le nombre de contrats concernés ; le montant à
 
 Un contrat est signalé quand une commission de **nature récurrente** (Encours par défaut) ne revient plus selon la périodicité observée jusque-là.
 
-- La **périodicité** est observée sur l'historique du contrat : intervalle médian entre deux commissions récurrentes. Elle n'est jamais demandée ; si elle est fausse, [corrigez-la depuis le prévisionnel](/features/pilotage/forecast#corriger-la-periodicite) — la correction vaut aussi ici.
-- Le **retard** est mesuré depuis la dernière commission reçue, par rapport à cette périodicité.
-- Le **montant non perçu** est estimé au dernier montant réellement encaissé — jamais reconstitué depuis assiette × taux.
+- La **périodicité** est observée sur l'historique du contrat : intervalle médian entre deux commissions récurrentes, à raison d'un versement par période de bordereau. Elle n'est jamais demandée ; si elle est fausse, [corrigez-la depuis le prévisionnel](/features/pilotage/forecast#corriger-la-periodicite) — la correction vaut aussi ici.
+- Le **retard** est mesuré depuis la dernière commission reçue, par rapport à cette périodicité, en laissant aux bordereaux du partenaire leur **délai habituel d'arrivée** : un contrat n'est signalé que si le bordereau qui devait porter son versement aurait déjà dû être importé.
+- Le **montant non perçu** est estimé au dernier versement réellement encaissé (le dernier positif, une régularisation n'en est pas un), multiplié par les versements dont le bordereau aurait dû arriver — jamais reconstitué depuis assiette × taux.
 
 Les colonnes : contrat et client, partenaire, origine, « depuis / attendue », non perçu (estimé).
 
