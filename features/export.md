@@ -82,7 +82,7 @@ La période est celle du **bordereau** (à défaut, la date de la commission), c
 | Encours retenu | L'encours retenu par le partenaire en **fin de période** : l'assiette du dernier relevé connu, jamais la somme des relevés |
 | Production | L'assiette des droits d'entrée de la période |
 | Dernière commission | Le mois de la dernière commission reçue, toutes périodes confondues |
-| Rythme, Prévisionnel, Prochain versement attendu | Repris du [prévisionnel](/features/pilotage/forecast) : rythme observé (ou corrigé), état (observé, fragile, corrigé, en retard…) et mois du prochain versement attendu |
+| Périodicité, Prévisionnel, Prochain versement attendu | Repris du [prévisionnel](/features/pilotage/forecast) : périodicité observée (ou corrigée), état (observé, fragile, corrigé, en retard…) et mois du prochain versement attendu |
 
 Le PDF, en paysage, garde le numéro, le client, le conseiller, le partenaire, le statut, les commissions, l'encours retenu, la production, la dernière commission et le prochain versement.
 

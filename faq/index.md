@@ -110,11 +110,11 @@ Conance signale, il n'exclut pas : un contrat annuel réapparaît quand son éch
 
 ### Pourquoi le prévisionnel ne projette-t-il pas tel contrat ?
 
-Un contrat vu une seule fois n'a pas de rythme observable : il est compté dans la réserve « vus une seule fois, non projetés », pas inventé. Déclarez une attente sur ce contrat pour le faire apparaître → [Prévisionnel](/features/pilotage/forecast).
+Un contrat vu une seule fois n'a pas de périodicité observable : il est compté dans la réserve « vus une seule fois, non projetés », pas inventé. Déclarez une attente sur ce contrat pour le faire apparaître → [Prévisionnel](/features/pilotage/forecast).
 
 ### Faut-il renseigner la périodicité des contrats ?
 
-Non, et il n'y a pas de champ pour cela : le rythme est **observé** sur l'historique de chaque contrat. La *période* d'une commission est le libellé du bordereau, sans rapport avec ce rythme.
+Non, et il n'y a pas de champ pour cela : la périodicité est **observée** sur l'historique de chaque contrat. La *période* d'une commission est le libellé du bordereau, sans rapport avec cette périodicité.
 
 ## Réglementaire
 

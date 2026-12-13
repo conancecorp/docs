@@ -31,8 +31,8 @@ Ou, mieux : **Charger une configuration** déjà sauvegardée pour ce partenaire
 
 Chaque champ marqué *(optionnel)* peut rester vide.
 
-::: info Période ≠ rythme
-La période est le libellé du **bordereau** : quand le partenaire a facturé. Elle n'a aucun rapport avec le rythme de commissionnement des contrats — un bordereau trimestriel peut contenir un contrat commissionné une fois par an. Conance n'utilise jamais la période pour deviner un rythme.
+::: info Période ≠ périodicité
+La période est le libellé du **bordereau** : quand le partenaire a facturé. Elle n'a aucun rapport avec la périodicité de commissionnement des contrats — un bordereau trimestriel peut contenir un contrat commissionné une fois par an. Conance n'utilise jamais la période pour deviner une périodicité.
 :::
 
 ## Les quatre sections
