@@ -80,7 +80,7 @@ La période est celle du **bordereau** (à défaut, la date de la commission), c
 | Commissions, Nombre de commissions | Sur la période |
 | *dont* (une colonne par nature) | Les commissions de la période, nature par nature |
 | Encours retenu | L'encours retenu par le partenaire en **fin de période** : l'assiette du dernier relevé connu, jamais la somme des relevés |
-| Production | L'assiette des droits d'entrée de la période |
+| Production | L'assiette des natures de production de la période (par défaut : Droit d'Entrée ; voir [Natures d'opération](/settings/operation-natures#comptee-au-pilotage)) |
 | Dernière commission | Le mois de la dernière commission reçue, toutes périodes confondues |
 | Périodicité, Prévisionnel, Prochain versement attendu | Repris du [prévisionnel](/features/pilotage/forecast) : périodicité observée (ou corrigée), état (observé, fragile, corrigé, en retard…) et mois du prochain versement attendu |
 

@@ -29,10 +29,12 @@ Les filtres sont gardés dans l'adresse de la page : un rechargement les conserv
 Deux tuiles en tête de page.
 
 - **Encours retenu par les partenaires** : somme des dernières assiettes connues, contrat par contrat. C'est la base sur laquelle chaque partenaire calcule sa commission récurrente — pas une valorisation du portefeuille à une date donnée.
-- **Production** : somme des montants commissionnés au titre des droits d'entrée (versements et souscriptions) sur la période.
+- **Production** : somme des bases de calcul de la période (versements et souscriptions).
+
+Par défaut, l'encours vient de la nature **Encours** et la production de **Droit d'Entrée**. D'autres natures peuvent y compter (un fonds en euros, des versements programmés…) : réglez-les dans [Natures d'opération](/settings/operation-natures#comptee-au-pilotage), colonne **Pilotage**. L'aide de chaque tuile liste les natures comptées.
 
 ::: info Règle de calcul de l'encours
-Pour chaque contrat, Conance retient le **dernier point de mesure** connu : la période la plus récente, puis le mois le plus récent à l'intérieur de cette période. Les lignes de ce dernier point sont additionnées (ce sont des supports différents d'un même contrat), jamais deux points successifs. Un relevé trimestriel qui contient janvier, février et mars n'est donc compté qu'une fois.
+Pour chaque contrat et chaque nature d'encours, Conance retient le **dernier point de mesure** connu : la période la plus récente, puis le mois le plus récent à l'intérieur de cette période. Les lignes de ce dernier point sont additionnées (ce sont des supports différents d'un même contrat), jamais deux points successifs. Un relevé trimestriel qui contient janvier, février et mars n'est donc compté qu'une fois.
 :::
 
 Si aucune assiette n'est exploitable sur le périmètre, la tuile affiche **Non disponible** : voyez la section *Couverture* ci-dessous.
@@ -71,8 +73,8 @@ Conance ne peut pas deviner une assiette absente des relevés. Un encours affich
 
 | Terme | Sens dans Conance |
 |-------|-------------------|
-| Encours retenu | Base de calcul retenue par le partenaire pour sa commission récurrente |
-| Production | Montants commissionnés en droits d'entrée |
+| Encours retenu | Base de calcul retenue par le partenaire pour sa commission récurrente, sur les natures comptées en encours (par défaut : Encours) |
+| Production | Bases de calcul de la période, sur les natures comptées en production (par défaut : Droit d'Entrée) |
 | Nature récurrente | Nature dont l'absence sur un contrat crée une attente (par défaut : Encours). Se règle dans [Natures d'opération](/settings/operation-natures) |
 | Périodicité observée | Intervalle habituel entre deux commissions récurrentes d'un contrat, déduit de son historique. Elle n'est jamais saisie |
 | Période | Libellé du **bordereau** (facturation du partenaire). Sans rapport avec la périodicité du contrat |
