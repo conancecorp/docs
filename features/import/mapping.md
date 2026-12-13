@@ -114,6 +114,8 @@ Le contrat choisi n'est jamais enregistré dans une [configuration](/features/im
 | Nom | **Nom complet (une colonne)** ou **Prénom + Nom (deux colonnes)** |
 | Adresse, email, téléphone | Optionnels |
 
+Avec une colonne **Nom complet**, l'ordre du nom et du prénom est reconnu sur toute la colonne, pour les clients comme pour les conseillers : « DUPONT Jean » et « Jean DUPONT » par les majuscules, « DUPONT JEAN » par les prénoms. La civilité est retirée, et une société (SCI, SARL…) garde son nom entier, sans prénom.
+
 ## Options avancées
 
 Repliées par défaut, elles évitent de retoucher le fichier avant l'import. Le bouton **Prévisualiser le résultat** montre l'effet sur les premières lignes.
